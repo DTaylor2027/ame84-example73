@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using the verification software or enumeration data."
+type: software
+title: "Verification programs for A four-site purity obstruction for Clifford encodings of Example 73"
+version: "1.0.0"
+authors:
+  - family-names: "Taylor"
+    given-names: "Dylan"
+    orcid: "https://orcid.org/0009-0002-2407-2482"
+license: MIT
+repository-code: "https://github.com/DTaylor2027/ame84-example73"
+keywords:
+  - "quantum information"
+  - "absolute maximal entanglement"
+  - "Clifford encodings"
+  - "quantum codes"
+preferred-citation:
+  type: article
+  title: "A four-site purity obstruction for Clifford encodings of Example 73"
+  authors:
+    - family-names: "Taylor"
+      given-names: "Dylan"
+      orcid: "https://orcid.org/0009-0002-2407-2482"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/DTaylor2027/ame84-example73"
+  license: CC-BY-4.0
